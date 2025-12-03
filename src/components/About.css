@@ -1,0 +1,175 @@
+.about {
+  background: linear-gradient(to bottom, #FFF8F0 0%, #FFE8D6 100%);
+}
+
+.about-content {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-flex-direction: column;
+  flex-direction: column;
+}
+
+.about-text {
+  text-align: left;
+}
+
+.about-text p {
+  margin-bottom: 1.5rem;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.stat-card h3 {
+  font-size: 3rem;
+  color: #D4845C;
+  margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.licenses-section {
+  margin-top: 3rem;
+  width: 100%;
+}
+
+.licenses-section h3 {
+  font-size: 2rem;
+  color: #C75B39;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.licenses-grid {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-flex-wrap: wrap;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.license-card {
+  background: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(199, 91, 57, 0.15);
+  text-align: center;
+  max-width: 280px;
+  width: 100%;
+  border: 2px solid #D4845C;
+}
+
+.license-card h4 {
+  font-size: 1rem;
+  color: #C75B39;
+  margin-bottom: 0.5rem;
+}
+
+.license-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 0.5rem;
+}
+
+.license-card p {
+  font-size: 0.8rem;
+  color: #666;
+  margin: 0.15rem 0;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .about-content {
+    padding: 0;
+  }
+
+  .about-content > * {
+    margin-bottom: 1.5rem;
+  }
+
+  .about-stats {
+    display: -webkit-flex;
+    display: flex;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+  }
+
+  .about-stats .stat-card {
+    margin-bottom: 1rem;
+  }
+
+  .about-text p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .stat-card {
+    padding: 1.25rem;
+  }
+
+  .stat-card h3 {
+    font-size: 2rem;
+  }
+
+  .stat-card p {
+    font-size: 0.9rem;
+    margin: 0;
+  }
+
+  .licenses-section {
+    margin-top: 2rem;
+  }
+
+  .licenses-section h3 {
+    font-size: 1.4rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .licenses-grid {
+    -webkit-flex-direction: row;
+    flex-direction: row;
+    gap: 0.75rem;
+  }
+
+  .license-card {
+    padding: 0.75rem;
+    max-width: 48%;
+    -webkit-flex: 1;
+    flex: 1;
+  }
+
+  .license-card h4 {
+    font-size: 1.1rem;
+  }
+
+  .license-card img {
+    border-radius: 8px;
+  }
+
+  .license-card p {
+    font-size: 0.85rem;
+  }
+}
