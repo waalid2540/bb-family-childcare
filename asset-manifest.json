@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/bb-family-childcare/static/css/main.4b2f96a1.css",
+    "main.css": "/bb-family-childcare/static/css/main.2e7b63f2.css",
     "main.js": "/bb-family-childcare/static/js/main.8f1823b7.js",
     "index.html": "/bb-family-childcare/index.html",
-    "main.4b2f96a1.css.map": "/bb-family-childcare/static/css/main.4b2f96a1.css.map",
+    "main.2e7b63f2.css.map": "/bb-family-childcare/static/css/main.2e7b63f2.css.map",
     "main.8f1823b7.js.map": "/bb-family-childcare/static/js/main.8f1823b7.js.map"
   },
   "entrypoints": [
-    "static/css/main.4b2f96a1.css",
+    "static/css/main.2e7b63f2.css",
     "static/js/main.8f1823b7.js"
   ]
 }
